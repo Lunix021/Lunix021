@@ -1,37 +1,33 @@
-# Hi, I’m Lunix021
+<h1 align="center">Hi, I’m Lunix021</h1>
 
-**Full-stack JavaScript developer · Web apps, desktop tools and distributed systems**
+<p align="center"><strong>Full-stack JavaScript developer</strong><br>Web applications · Distributed systems · Desktop tools</p>
 
-I build with React and Node.js. I’m especially interested in what happens after a click, from how a message reaches a friend to how a background job recovers when a worker stops.
+I build with React and Node.js. I’m interested in what happens after a click, from how a message reaches a friend to how a background job recovers when a worker stops.
 
 ## Featured projects
 
-### [Sidewide](https://github.com/Lunix021/DUAL-WIFI-ROUTING) · Windows networking
-
-Sidewide lets you download a large file over Ethernet while streaming video over Wi-Fi. It runs a local SOCKS5 proxy for each network adapter, so you can choose a connection for each proxy-aware app and see how much data it uses.
-
-### [Konnekt](https://github.com/Lunix021/KONNEKT) · Social media and live chat
-
-Share photos and short videos, follow creators, and send reels directly to friends. Cloudinary handles media storage, while Socket.IO delivers private messages in real time once both users connect.
-
-### [PLOS](https://github.com/Lunix021/PERSONAL-LIFE-OPERATING-SYSTEM) · Personal Life Operating System
-
-My first MERN app brings tasks, study sessions, workouts and expenses into one dashboard. A study timer survives a page refresh, and session history shows how much time went into each subject.
-
-### [TaskFlow](https://github.com/Lunix021/distributed-job-platform) · Distributed job queue
-
-*Private repository · Access required*
-
-TaskFlow moves image processing, email delivery and CSV generation out of the web request. PostgreSQL records the work, BullMQ queues it in Redis, and workers retry failed jobs. The dashboard streams progress through server-sent events.
+| Project | What you can do |
+| --- | --- |
+| **[TaskFlow](https://github.com/Lunix021/distributed-job-platform)** | Queue a photo resize, email or CSV report and close the tab. Workers process the job in the background, and the dashboard shows progress and results. [See how it recovers from failures →](https://github.com/Lunix021/distributed-job-platform#what-makes-taskflow-different) |
+| **[Sidewide](https://github.com/Lunix021/DUAL-WIFI-ROUTING)** | Download a game over Ethernet while streaming over Wi-Fi. This Windows app runs a SOCKS5 proxy for each network adapter and tracks how much data each connection uses. |
+| **[Konnekt](https://github.com/Lunix021/KONNEKT)** | Share photos and short videos, follow creators and send reels to friends in live private chats. Cloudinary stores the media and Socket.IO delivers messages. |
+| **[PLOS](https://github.com/Lunix021/PERSONAL-LIFE-OPERATING-SYSTEM)** | Plan tasks, time study sessions and log workouts and expenses in one dashboard. My first MERN app keeps the study timer running across page reloads. |
 
 ## Tech stack
 
-| Area | Technologies |
-| --- | --- |
-| Languages | JavaScript, SQL, HTML, CSS |
-| Frontend | React, Vite, Tailwind CSS |
-| Backend | Node.js, Express, REST APIs |
-| Data and queues | PostgreSQL, MongoDB, Mongoose, Redis, BullMQ |
-| Real-time communication | Socket.IO, Server-Sent Events |
-| Desktop and networking | Electron, Node.js TCP sockets, SOCKS5 |
-| Infrastructure and tools | Docker Compose, Nginx, Git, GitHub |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,html,css,react,vite,tailwind,electron&amp;perline=7" alt="JavaScript, HTML, CSS, React, Vite, Tailwind CSS and Electron"><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,docker,nginx&amp;perline=7" alt="Node.js, Express, MongoDB, PostgreSQL, Redis, Docker and Nginx">
+</p>
+
+- **Interfaces** · React, Vite, Tailwind CSS and Electron
+- **APIs and live updates** · Node.js, Express, REST, Socket.IO and Server-Sent Events
+- **Data and background work** · SQL, PostgreSQL, MongoDB, Mongoose, Redis and BullMQ
+- **Development and deployment** · Git, GitHub, Docker Compose and Nginx
+
+## GitHub activity
+
+<p align="center">
+  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lunix021&amp;theme=github_dark" alt="Lunix021’s GitHub contributions over the past year and public repository count"><br>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lunix021&amp;theme=github_dark" alt="GitHub commits, stars, pull requests, issues and repositories contributed to"><img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lunix021&amp;theme=github_dark" alt="Most used languages by repository count">
+</p>
